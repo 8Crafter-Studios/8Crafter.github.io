@@ -18,7 +18,7 @@
                 },
                 {
                     "label": "Compatiblity",
-                    "description": "Choose this schema want you plugin to work in Ore UI Customizer versions before v1.17.0+BUILD.8, but this will also result in you being unable to use comments and trailing commas in this file. This schema is identical to the other except that is marks comments and trailing commas as not allowed.",
+                    "description": "Choose this schema if you want your plugin to work in Ore UI Customizer versions before v1.17.0+BUILD.8, but this will also result in you being unable to use comments and trailing commas in this file. This schema is identical to the other except that is marks comments and trailing commas as not allowed.",
                     "body": "https://www.8crafter.com/schemas/ouic/plugin/manifest.legacy_compat.schema.json"
                 }
             ]
