@@ -712,6 +712,9 @@ body.overlay_page_visible .possible_scroll_y {
 .alert.warning {
     background-color: #ff9800;
 }
+.alert.important {
+    background-color: hsl(300, 100%, 34%);
+}
 
 .closebtn {
     margin-left: 15px;

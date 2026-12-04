@@ -23,6 +23,14 @@ export default function getComponent(tabIndex = -1, page = "") {
             </div>`
             :   ""
         }
+        ${
+            page === "utilities/ore-ui-customizer" ?
+                `<div id="ore-ui-customizer_update-status_alert" class="alert important">
+                <span class="closebtn" onclick="this.parentElement.style.display='none';">&times;</span>
+                The Ore UI Customizer is not abandoned, many features will still work in the latest version (you can ignore the partially failed installation message, that just means some features haven't been updated yet), and the other features will be updated when I get a chance.
+            </div>`
+            :   ""
+        }
         <ul class="horizontal-nav full-sized-nav">
             <li class="NavLink_8Crafter"><a href="/" style="padding-top: 4px; padding-bottom: 4px"><image title="8Crafter" src="/favicon.ico" width="32px" height="32px" class="piximg" style="vertical-align: middle; margin-right: 5px; padding: 2px 0px"></image><span class="NavLink_8Crafter_Span" style="vertical-align: text-bottom; font-size: 32px; font-family: Mojangles; line-height: initial">8Crafter</span></a></li>
             <li${tabIndex === 0 ? ' class="active"' : ""}><a href="/index" rel="keep-params">Home</a></li>
